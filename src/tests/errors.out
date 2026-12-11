@@ -5677,6 +5677,9 @@ For more info, see https://github.com/oxidecomputer/openapi-lint#paths
 The operation for /projects/{project_name}/instances post is named "projectInstancesPost" which is not snake_case
 For more info, see https://github.com/oxidecomputer/openapi-lint#naming
 
+The parameter "pageToken" to hardware_racks_get should be snake_case.
+For more info, see https://github.com/oxidecomputer/openapi-lint#naming
+
 The return type for unit_return was a trivial null.
 For more info, see https://github.com/oxidecomputer/openapi-lint#trivial-null-response
 

@@ -176,6 +176,13 @@
         "operationId": "hardware_racks_get",
         "parameters": [
           {
+            "in": "header",
+            "name": "If-Match",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
             "in": "query",
             "name": "limit",
             "schema": {
@@ -188,7 +195,7 @@
           },
           {
             "in": "query",
-            "name": "page_token",
+            "name": "pageToken",
             "schema": {
               "description": "Token returned by previous call to retreive the subsequent page",
               "type": "string"
