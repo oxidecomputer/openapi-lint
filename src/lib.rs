@@ -310,6 +310,9 @@ impl Validator {
             .iter()
             .filter_map(|ref_or_param| {
                 let param = ref_or_param.item(&spec.components)?;
+                if matches!(param, Parameter::Header { .. }) {
+                    return None;
+                }
 
                 let name = &param.parameter_data_ref().name;
                 let snake = name.to_snake_case();
